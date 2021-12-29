@@ -7,6 +7,7 @@
 - https://dev.to/htech/exploring-vertical-slices-in-dotnet-core-3mik
 
 - https://youtu.be/Y9NMuziC4Ms
+- https://youtu.be/SUiWfhAhgQw
 - https://youtu.be/Bd83nPK_K3U
 - https://youtu.be/siiDRDLhbQg
 
