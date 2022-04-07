@@ -16,3 +16,5 @@
 
 - https://github.com/max-arshinov/DotNext-Moscow-2020
 
+- https://gist.github.com/Calabonga/9d90efad4003bc4743bf83b18dd4ec1c
+
